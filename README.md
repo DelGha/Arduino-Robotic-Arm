@@ -1,12 +1,27 @@
+# Arduino Robotic Arm Project
 
-The project presents a robotic arm alongside an Android App to control it.
+This project features a robotic arm controlled by an Android app and an Arduino display interface. It was developed as part of the Design with Microprocessors laboratory during the 3rd year of study, in collaboration with my colleague Alexandru Cristian Moldovan.
 
-A display is also programmed in Arduino to help control the arm if no phone app is desired.
+## Overview
 
-Project was made for the Design with Microprocessors laboratory during the 3rd year of study, with my colleague Alexandru Cristian Moldovan.
+The Arduino Robotic Arm project combines hardware and software components to create a functional robotic arm system. The system includes an Android app for remote control and an Arduino display for manual control when a phone app is not available.
 
-![image](https://github.com/DelGha/Arduino-Robotic-Arm/assets/116180026/80cd0ce8-0f89-460f-a03c-89ee348fb945)
+## Features
 
-![image](https://github.com/DelGha/Arduino-Robotic-Arm/assets/116180026/426b7961-94be-44fa-9524-1106812d7561)
+- Robotic arm controlled via an Android app.
+- Arduino display interface for manual control.
+- Integration of hardware and software components.
 
-![image](https://github.com/DelGha/Arduino-Robotic-Arm/assets/116180026/c6f136fa-d400-41e6-83af-8ef33386c32b)
+## Usage
+
+To use the Arduino Robotic Arm project, follow these steps:
+
+1. Set up the robotic arm hardware according to the provided instructions.
+2. Install the Android app on your smartphone for remote control.
+3. Alternatively, use the Arduino display interface for manual control.
+4. Follow the documentation provided in the repository for further instructions and troubleshooting.
+
+## Documentation
+
+For detailed documentation and setup instructions, refer to the documentation provided in the repository.
+
